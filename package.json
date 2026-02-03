@@ -1,0 +1,14 @@
+{
+  "name": "crypto-tax-calculator",
+  "version": "1.0.0",
+  "description": "Calculate tax implications of cryptocurrency transactions",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["crypto", "tax", "calculator", "bitcoin", "ethereum"],
+  "author": "",
+  "license": "MIT"
+}
